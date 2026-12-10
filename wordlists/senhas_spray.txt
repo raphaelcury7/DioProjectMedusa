@@ -1,0 +1,4 @@
+password
+12356
+Welcome123
+msfadmin
